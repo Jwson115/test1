@@ -1,0 +1,4 @@
+.env
+*.log
+kimp_history.json
+bot_state.json
